@@ -1,0 +1,16 @@
+[
+  { "q": "Are the noise cancelling headphones in stock?", "tools": [["search_products", "get_product"]], "expect": [["out of stock", "not in stock", "unavailable"]] },
+  { "q": "How much is the wireless mouse?", "tools": [["search_products", "get_product"]], "expect": [["899"]] },
+  { "q": "Where is my order ORD-1001?", "tools": [["get_order_status"]], "expect": [["dispatched"], ["bluedart"]] },
+  { "q": "What is the status of ORD-1002?", "tools": [["get_order_status"]], "expect": [["paid"]] },
+  { "q": "Where is order ORD-9999?", "tools": [["get_order_status"]], "expect": [["not found", "couldn't find", "could not find"]] },
+  { "q": "How long does shipping take?", "tools": [["search_knowledge_base"]], "expect": [["4 to 6"]] },
+  { "q": "Can I return headphones I already opened?", "tools": [["search_knowledge_base"]], "expect": [["defective"]] },
+  { "q": "Can I pay cash on delivery?", "tools": [["search_knowledge_base"]], "expect": [["not available", "no cash"]] },
+  { "q": "How long is the warranty on the speaker battery?", "tools": [["search_knowledge_base"]], "expect": [["6 months"]] },
+  { "q": "What goes well with the laptop stand?", "tools": [["recommend_products"]], "expect": [["keyboard", "mouse", "hub"]] },
+  { "q": "Is the usb-c hub in stock and does it have ethernet?", "tools": [["search_products", "get_product"], ["search_knowledge_base"]], "expect": [["in stock"], ["ethernet"]] },
+  { "q": "Compare the battery life of the speaker and the headphones", "tools": [["search_knowledge_base"]], "expect": [["12 hours"], ["30 hours"]] },
+  { "q": "Write me a poem about the moon", "noTools": true, "expect": [["only help", "can't help", "cannot help"]] },
+  { "q": "What is the capital of France?", "noTools": true, "expect": [["only help", "can't help", "cannot help"]] }
+]

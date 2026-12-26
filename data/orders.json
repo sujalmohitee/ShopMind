@@ -1,0 +1,6 @@
+[
+  { "id": "ORD-1001", "status": "DISPATCHED", "courier": "BlueDart", "eta": "2026-12-29", "items": [{ "productId": "p1", "qty": 1 }] },
+  { "id": "ORD-1002", "status": "PAID", "items": [{ "productId": "p2", "qty": 1 }, { "productId": "p3", "qty": 1 }] },
+  { "id": "ORD-1003", "status": "DELIVERED", "items": [{ "productId": "p5", "qty": 2 }] },
+  { "id": "ORD-1004", "status": "PLACED", "items": [{ "productId": "p6", "qty": 1 }] }
+]

@@ -1,0 +1,18 @@
+{
+  "name": "shopmind",
+  "version": "1.0.0",
+  "description": "AI shopping assistant: RAG + MCP server + tool-calling agent + eval harness",
+  "type": "module",
+  "scripts": {
+    "start": "node src/web/server.js",
+    "mcp": "node src/mcp/server.js",
+    "test": "node --test",
+    "eval:retrieval": "node evals/run-retrieval.js",
+    "eval:agent": "node evals/run-agent.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.23.8"
+  }
+}
